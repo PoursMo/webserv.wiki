@@ -23,5 +23,7 @@
 - When a user requests a URL that maps to a directory and no default file exists in that directory, if autoindex is on, the server will generates a page showing all files/subdirectories inside that folder, if autoindex is off, it will return 403 Forbidden.
 #### `index` [file] [...]
 - Set a default file to serve when the request is for a directory.
+#### `upload_store` [path]
+- Allows the route to accept uploaded files to save them in path.
 #### `cgi` [TBD]
 - TBD
