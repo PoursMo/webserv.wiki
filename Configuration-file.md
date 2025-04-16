@@ -1,5 +1,5 @@
-[Configuring NGINX as a Web Server](https://docs.nginx.com/nginx/admin-guide/web-server/web-server/)
-[NGINX error pages](https://github.com/nginx/nginx/blob/master/src/http/ngx_http_special_response.c)
+- [Configuring NGINX as a Web Server](https://docs.nginx.com/nginx/admin-guide/web-server/web-server/)
+- [NGINX error pages](https://github.com/nginx/nginx/blob/master/src/http/ngx_http_special_response.c)
 
 ## `server`
 #### **`listen`** [host][:port]
