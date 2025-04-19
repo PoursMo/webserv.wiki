@@ -1,4 +1,4 @@
-- Parsing conf file => creation of servers (fork for each ?)
+- Parsing conf file => creation of servers
 - launch servers:
 - parse HTTP request
 - create HTTP response
