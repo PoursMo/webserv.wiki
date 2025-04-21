@@ -1,4 +1,4 @@
-### Parse conf file
+### Parse conf or default (if no args) file
 - open, read, write
 - or C++ fstreams
 ### Create server(s)
