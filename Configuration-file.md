@@ -42,6 +42,7 @@
 - **Example**: `"path" : "/"` for root or `"path" : "/example"`
 #### `"methods"` `:` `[` `"method"` `,` `"method"` ... `]`
 - Allowed HTTP methods
+- Only `GET`, `POST`, and `DELETE` are supported
 - If omitted, all methods are allowed.
 - **Example**: `"methods" : [ "GET", "POST" ]`
 #### `"return"` `:` `{` `"code"` `:` `"url"` `}`
