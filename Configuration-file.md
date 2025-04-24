@@ -1,29 +1,71 @@
-- [Configuring NGINX as a Web Server](https://docs.nginx.com/nginx/admin-guide/web-server/web-server/)
-- [NGINX error pages](https://github.com/nginx/nginx/blob/master/src/http/ngx_http_special_response.c)
+- **Root level**: Must be a `servers` object with an array of objects as it value.
 
-## `server`
-#### **`listen`** [host]:[port]
-- If a port is omitted, the standard port is used (80 or 8000 depending on superuser privileges).
-- If an address is omitted, the server listens on all addresses (0.0.0.0).
-- If the `listen` directive is not included at all, the standard port is used and the server listens on all addresses.
-#### **`server_name`** [name] [...]
-- The first server for a host:port will be the default for this host:port.
-#### `error_page` [code] [path]
-- If omitted, will use default pages.
-#### `client_max_body_size` [0-65535]
-- Maximum allowed size for client request bodies.
-- If omitted, the size will default to 1024.
-### `location` [path]
-#### `methods` [method] [...]
-#### `return` [code] [path]
-- The first parameter of return is a response code. The optional second parameter is the URL of a redirect (for codes 301, 302, 303, and 307).
-#### `root` [path]
-- The server will serve files from this path.
-#### `autoindex` [on/off]
-- When a user requests a URL that maps to a directory and no default file exists in that directory, if autoindex is on, the server will generates a page showing all files/subdirectories inside that folder, if autoindex is off, it will return 403 Forbidden.
-#### `index` [file] [...]
-- Set a default file to serve when the request is for a directory.
-#### `upload_store` [path]
-- Allows the route to accept uploaded files to save them in path.
-#### `cgi` [TBD]
-- TBD
+```json
+{
+	"servers": [
+		{
+			"listen": ":8080",
+			"server_name": "example.org"
+		},
+		{
+			"listen": "127.0.0.1",
+			"server_name": "example.com"
+		}
+	]
+}
+```
+
+## Server block
+#### `"listen"` `:` `"host:port"`
+- Defines the IP address and port the server listens on.
+- **Format**: `"host:port"` or `"host"` or `":port"`
+- **Behavior**:
+  - If host is omitted (e.g., `":8080"`), the server listens on all addresses (`0.0.0.0`).
+  - If port is omitted (e.g., `"127.0.0.1"`), the standard port is used (`80` or `8000` depending on superuser privileges).
+  - If the `listen` directive is not included at all, the standard port is used and the server listens on all addresses.
+- **Example**: `"listen" : "127.0.0.1:8080"`
+#### `"server_name"` `:` `[` `"name"` `,` `"name"` ... `]`
+- Specifies the server's hostname(s) for virtual hosting.
+- The first server block for a given `host:port` becomes the default for that address.
+- **Example**: `"server_name" : [ "example.org", "www.example.org" ]`
+#### `"error_page"` `:` `{` `"code"` `:` `"path"` `}`
+- Custom error page paths for HTTP status codes.
+- If omitted, default error pages are used.
+- **Example**: `"error_page" : { "404" : "/errors/not_found.html" }`
+#### `"client_max_body_size"` `:` `size`
+- Maximum allowed client request body size (in bytes).
+- **Range**: `0`-`65535`
+- **Example**: `"client_max_body_size" : 2048`
+### Route configuration (`locations` array)
+#### `"path"` `:` `"/route-path"`
+- The URL path prefix to match
+- **Example**: `"path" : "/"` for root or `"path" : "/example"`
+#### `"methods"` `:` `[` `"method"` `,` `"method"` ... `]`
+- Allowed HTTP methods
+- If omitted, all methods are allowed.
+- **Example**: `"methods" : [ "GET", "POST" ]`
+#### `"return"` `:` `{` `"code"` `:` `"url"` `}`
+- Controls redirection or custom responses.
+- `code` refers to a HTTP status code (e.g., `301`, `404`).
+- `url` is only required for redirect codes (`301`, `302`, `303`, `307`).
+- **Example**: `"return" : { "404" }` or `"return" : { "404" : "/redirect.html" }`
+#### `"autoindex"` `:` `"on"`/`"off"`
+- Directory listing behavior:
+  - `on`: Shows directory contents when no index file exists.
+  - `off`: Returns 403 Forbidden (default).
+- **Example**: `"autoindex" : "off"`
+#### `"index"` `:` `[` `"file"` `,` `"file"` ... `]`
+- Default files to serve for directory requests.
+- **Example**: `"index" : [ "index.html", "index.htm" ]`
+#### `"upload_store"` `:` `"/directory"`
+- Enables file uploads and specifies storage directory.
+- Disabled if omitted.
+- **Example**: `"upload_store" : "/uploads"`
+#### `cgi` `TBD`
+- `TBD`
+
+## Example full configuration
+
+```json
+// write full example config
+```
