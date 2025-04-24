@@ -48,8 +48,8 @@
 #### `"return"` `:` `{` `"code"` `:` `"url"` `}`
 - Controls redirection or custom responses.
 - `code` refers to a HTTP status code (e.g., `301`, `404`).
-- `url` is only required for redirect codes (`301`, `302`, `303`, `307`).
-- **Example**: `"return" : { "404" }` or `"return" : { "404" : "/redirect.html" }`
+- `url` is only used for redirect codes (`301`, `302`, `303`, `307`).
+- **Example**: `"return" : { "404" : "" }` or `"return" : { "404" : "/redirect.html" }`
 #### `"root"` `:` `"url"`
 - Base directory for serving static files.
 - **Example**: `"root" : "/var/www/html"`
