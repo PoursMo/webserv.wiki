@@ -28,7 +28,7 @@
 - Specifies the server's hostname(s) for virtual hosting.
 - The first server block for a given `host:port` becomes the default for that address.
 - **Example**: `"server_name" : [ "example.org", "www.example.org" ]`
-#### `"error_page"` `:` `{` `"code"` `:` `"file"` `}`
+#### `"error_page"` `:` `[` `{` `"code"` `:` `"file"` `}` `,` `{` `"code"` `:` `"file"` `}` ... `]`
 - Custom error page paths for HTTP status codes.
 - If omitted, default error pages are used.
 - **Example**: `"error_page" : { "404" : "/errors/not_found.html" }`
@@ -50,6 +50,9 @@
 - `code` refers to a HTTP status code (e.g., `301`, `404`).
 - `url` is only required for redirect codes (`301`, `302`, `303`, `307`).
 - **Example**: `"return" : { "404" }` or `"return" : { "404" : "/redirect.html" }`
+#### `"root"` `:` `"url"`
+- Base directory for serving static files.
+- **Example**: `"root" : "/var/www/html"`
 #### `"autoindex"` `:` `"on"`/`"off"`
 - Directory listing behavior:
   - `on`: Shows directory contents when no index file exists.
