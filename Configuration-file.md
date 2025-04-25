@@ -28,10 +28,10 @@
 - Specifies the server's hostname(s) for virtual hosting.
 - The first server block for a given `host:port` becomes the default for that address.
 - **Example**: `"server_name" : [ "example.org", "www.example.org" ]`
-#### `"error_page"` `:` `[` `{` `"code"` `:` `"file"` `}` `,` `{` `"code"` `:` `"file"` `}` ... `]`
+#### `"error_page"` `:` `{` `"code"` `:` `"file"` `,` `"code"` `:` `"file"` `}` ...
 - Custom error page paths for HTTP status codes.
 - If omitted, default error pages are used.
-- **Example**: `"error_page" : { "404" : "/errors/not_found.html" }`
+- **Example**: `"error_page" : { "403" : "/errors/forbidden.html", "404" : "/errors/not_found.html" }`
 #### `"client_max_body_size"` `:` `size`
 - Maximum allowed client request body size (in bytes).
 - **Range**: `0`-`65535`
