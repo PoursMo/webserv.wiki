@@ -55,8 +55,8 @@
 - **Example**: `"root" : "/var/www/html"`
 #### `"autoindex"` `:` `true`/`false`
 - Directory listing behavior:
-  - `on`: Shows directory contents when no index file exists.
-  - `off`: Returns 403 Forbidden (default).
+  - `true`: Shows directory contents when no index file exists.
+  - `false`: Returns 403 Forbidden (default).
 - **Example**: `"autoindex" : false`
 #### `"index"` `:` `[` `"file"` `,` `"file"` ... `]`
 - Default files to serve for directory requests.
