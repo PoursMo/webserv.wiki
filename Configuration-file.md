@@ -53,11 +53,11 @@
 #### `"root"` `:` `"url"`
 - Base directory for serving static files.
 - **Example**: `"root" : "/var/www/html"`
-#### `"autoindex"` `:` `"on"`/`"off"`
+#### `"autoindex"` `:` `true`/`false`
 - Directory listing behavior:
   - `on`: Shows directory contents when no index file exists.
   - `off`: Returns 403 Forbidden (default).
-- **Example**: `"autoindex" : "off"`
+- **Example**: `"autoindex" : false`
 #### `"index"` `:` `[` `"file"` `,` `"file"` ... `]`
 - Default files to serve for directory requests.
 - **Example**: `"index" : [ "index.html", "index.htm" ]`
