@@ -21,7 +21,7 @@
 - **Format**: `"host:port"` or `"host"` or `":port"`
 - **Behavior**:
   - If host is omitted (e.g., `":8080"`), the server listens on all addresses (`0.0.0.0`).
-  - If port is omitted (e.g., `"127.0.0.1"`), the standard port is used (`80` or `8000` depending on superuser privileges).
+  - If port is omitted (e.g., `"127.0.0.1"`), the standard port is used (`8000`).
   - If the `listen` directive is not included at all, the standard port is used and the server listens on all addresses.
 - **Example**: `"listen" : "127.0.0.1:8080"`
 #### `"server_name"` `:` `[` `"name"` `,` `"name"` ... `]`
