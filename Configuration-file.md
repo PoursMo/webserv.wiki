@@ -1,4 +1,4 @@
-- **Root level**: Must be a `servers` object with an array of objects as it value.
+- **Root level**: Must be a `"servers"` object with an array of objects as it value.
 
 ```json
 {
