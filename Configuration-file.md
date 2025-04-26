@@ -4,11 +4,12 @@
 {
 	"servers": [
 		{
-			"listen": ":8080",
+			"port": 8080,
 			"server_name": "example.org"
 		},
 		{
-			"listen": "127.0.0.1",
+			"address": "127.0.0.1",
+                        "port": 8081,
 			"server_name": "example.com"
 		}
 	]
