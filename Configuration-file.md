@@ -16,14 +16,14 @@
 ```
 
 ## Server block
-#### `"listen"` `:` `"host:port"`
-- Defines the IP address and port the server listens on.
-- **Format**: `"host:port"` or `"host"` or `":port"`
-- **Behavior**:
-  - If host is omitted (e.g., `":8080"`), the server listens on all addresses (`0.0.0.0`).
-  - If port is omitted (e.g., `"127.0.0.1"`), the standard port is used (`8000`).
-  - If the `listen` directive is not included at all, the standard port is used and the server listens on all addresses.
-- **Example**: `"listen" : "127.0.0.1:8080"`
+#### `"address"` `:` `"IPv4"`
+- Defines the IP address the server listens on.
+- If omitted, the server listens on all addresses (`0.0.0.0`).
+- **Example**: `"address" : "127.0.0.1"`
+#### `"port"` `:` `port`
+- Defines the port the server listens on.
+- If omitted, the standard port is used (`8000`).
+- **Example**: `"port" : 8080`
 #### `"server_name"` `:` `[` `"name"` `,` `"name"` ... `]`
 - Specifies the server's hostname(s) for virtual hosting.
 - The first server block for a given `host:port` becomes the default for that address.
