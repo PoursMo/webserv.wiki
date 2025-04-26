@@ -45,7 +45,7 @@
 - Only `GET`, `POST`, and `DELETE` are supported
 - If omitted, all methods are allowed.
 - **Example**: `"methods" : [ "GET", "POST" ]`
-#### `"return"` `:` `{` `"code"` `:` `"url"` / `null` `}`
+#### `"return"` `:` `{` `"code"` `:` `null` / `"url"` `}`
 - Controls redirection or custom responses.
 - `code` refers to a HTTP status code (e.g., `301`, `404`).
 - `url` is only used for redirect codes (`301`, `302`, `303`, `307`).
