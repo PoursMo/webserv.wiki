@@ -40,7 +40,7 @@
 #### `"path"` `:` `"path"`
 - The URL path prefix to match
 - **Example**: `"path" : "/"` for root or `"path" : "/example"`
-#### `"methods"` `:` `[` `"method"` `,` `"method"` ... `]`
+#### `"method"` `:` `[` `"method"` `,` `"method"` ... `]`
 - Allowed HTTP methods
 - Only `GET`, `POST`, and `DELETE` are supported
 - If omitted, all methods are allowed.
