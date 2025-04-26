@@ -45,11 +45,11 @@
 - Only `GET`, `POST`, and `DELETE` are supported
 - If omitted, all methods are allowed.
 - **Example**: `"methods" : [ "GET", "POST" ]`
-#### `"return"` `:` `{` `"code"` `:` `null` / `"url"` `}`
+#### `"return"` `:` `{` `"code"` `:` `"url"` `}`
 - Controls redirection or custom responses.
 - `code` refers to a HTTP status code (e.g., `301`, `404`).
 - `url` is only used for redirect codes (`301`, `302`, `303`, `307`).
-- **Example**: `"return" : { "404" : null }` or `"return" : { "302" : "/redirect.html" }`
+- **Example**: `"return" : { "404" : "" }` or `"return" : { "302" : "/redirect.html" }`
 #### `"root"` `:` `"path"`
 - Base directory for serving static files.
 - **Example**: `"root" : "/var/www/html"`
