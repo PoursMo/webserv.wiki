@@ -45,7 +45,7 @@
 - Only `GET`, `POST`, and `DELETE` are supported
 - If omitted, all methods are allowed.
 - **Example**: `"methods" : [ "GET", "POST" ]`
-#### `"return"` `:` `{` `"code"` `:` `"url"`/`null` `}`
+#### `"return"` `:` `{` `"code"` `:` `"url"` / `null` `}`
 - Controls redirection or custom responses.
 - `code` refers to a HTTP status code (e.g., `301`, `404`).
 - `url` is only used for redirect codes (`301`, `302`, `303`, `307`).
@@ -53,7 +53,7 @@
 #### `"root"` `:` `"url"`
 - Base directory for serving static files.
 - **Example**: `"root" : "/var/www/html"`
-#### `"autoindex"` `:` `true`/`false`
+#### `"autoindex"` `:` `true` / `false`
 - Directory listing behavior:
   - `true`: Shows directory contents when no index file exists.
   - `false`: Returns 403 Forbidden (default).
