@@ -37,7 +37,7 @@
 - **Range**: `0`-`65535`
 - **Example**: `"client_max_body_size" : 2048`
 ### Route configuration (`locations` array)
-#### `"path"` `:` `"/route-path"`
+#### `"path"` `:` `"path"`
 - The URL path prefix to match
 - **Example**: `"path" : "/"` for root or `"path" : "/example"`
 #### `"methods"` `:` `[` `"method"` `,` `"method"` ... `]`
