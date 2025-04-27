@@ -7,6 +7,14 @@
 - getaddrinfo, gai_strerror
 ### Launch server(s)
 - accept
+- Route Requests to Configurations
+When a request arrives:
+
+    Match the Host header to the server_name in your config.
+
+    Find the longest matching location path prefix from the JSON.
+
+    Apply the rules (e.g., serve files, proxy_pass, return redirects).
 ### Receive HTTP request
 - recv, read
 ### Send HTTP response
