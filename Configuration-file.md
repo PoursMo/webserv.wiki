@@ -33,6 +33,7 @@
 #### `"client_max_body_size"` `:` `size`
 - Maximum allowed client request body size (in bytes).
 - **Range**: `0`-`65535`
+- If omitted, default is `1024`.
 - **Example**: `"client_max_body_size" : 2048`
 ### Route configuration (`locations` array)
 #### `"path"` `:` `"path"`
