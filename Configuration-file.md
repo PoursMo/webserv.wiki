@@ -51,7 +51,8 @@
 - **Example**: `"return" : { "404" : "" }` or `"return" : { "302" : "/redirect.html" }`
 #### `"root"` `:` `"path"`
 - Base directory for serving static files.
-- **Example**: `"root" : "/var/www/html"`
+- If omitted, default is `"/var/www/html"`
+- **Example**: `"root" : "/website"`
 #### `"autoindex"` `:` `true` / `false`
 - Directory listing behavior:
   - `true`: Shows directory contents when no index file exists.
