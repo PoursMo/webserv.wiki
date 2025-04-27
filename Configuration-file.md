@@ -24,6 +24,7 @@
 #### `"server_name"` `:` `[` `"name"` `,` `"name"` ... `]`
 - Specifies the server's hostname(s) for virtual hosting.
 - The first server block for a given `host:port` becomes the default for that address.
+- If omitted, the server will respond to any Host header that do not match other server.
 - **Example**: `"server_name" : [ "example.org", "www.example.org" ]`
 #### `"error_page"` `:` `{` `"code"` `:` `"file"` `,` `"code"` `:` `"file"` ... `}`
 - Custom error page paths for HTTP status codes.
