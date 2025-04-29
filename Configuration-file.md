@@ -61,7 +61,8 @@
 - **Example**: `"autoindex" : false`
 #### `"index"` `:` `[` `"file"` `,` `"file"` ... `]`
 - Default files to serve for directory requests.
-- **Example**: `"index" : [ "index.html", "index.htm" ]`
+- If omitted, serves `index.html`
+- **Example**: `"index" : [ "mypage.html", "mypage.htm" ]`
 #### `"upload_store"` `:` `"path"`
 - Enables file uploads and specifies storage directory.
 - Disabled if omitted.
