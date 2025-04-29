@@ -1,7 +1,7 @@
 Welcome to the webserv wiki!
 
 ## Useful links:
-- [HTTP/1.1 RFC 2616](https://datatracker.ietf.org/doc/html/rfc2616)
+- [HTTP/1.1 RFC 9112](https://datatracker.ietf.org/doc/html/rfc9112)
 - [CGI](https://en.wikipedia.org/wiki/Common_Gateway_Interface)
 - [BSD sockets](https://en.wikipedia.org/wiki/Berkeley_sockets#Socket_API_functions)
 - [Configuring NGINX as a Web Server](https://docs.nginx.com/nginx/admin-guide/web-server/web-server/)
