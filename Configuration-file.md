@@ -40,11 +40,11 @@
 - **required**
 - The URL path prefix to match
 - **Example**: `"path" : "/"` for root or `"path" : "/example"`
-#### `"methods"` `:` `[` `"method"` `,` `"method"` ... `]`
+#### `"method"` `:` `[` `"method"` `,` `"method"` ... `]`
 - Allowed HTTP methods
 - Only `GET`, `POST`, and `DELETE` are supported
 - If omitted, all methods are allowed.
-- **Example**: `"methods" : [ "GET", "POST" ]`
+- **Example**: `"method" : [ "GET", "POST" ]`
 #### `"return"` `:` `{` `"code"` `:` `"url"` `}`
 - Controls redirection or custom responses.
 - `code` refers to a HTTP status code (e.g., `301`, `404`).
