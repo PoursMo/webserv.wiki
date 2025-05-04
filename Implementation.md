@@ -21,3 +21,11 @@ When a request arrives:
 - send
 #### cgi
 - execve, pipe, dup, dup2, fork, socketpair, waitpid
+
+
+
+class ideas:
+- http message
+  - request
+  - response
+- http_error (inherited from std::exception)
