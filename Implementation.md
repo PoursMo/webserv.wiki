@@ -24,7 +24,7 @@ When a request arrives:
 
 
 
-class ideas:
+## class ideas:
 - http message
   - request
   - response
