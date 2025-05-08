@@ -9,3 +9,4 @@ Welcome to the webserv wiki!
 - [NGINX on github](https://github.com/nginx/nginx)
 - [NGINX error pages](https://github.com/nginx/nginx/blob/master/src/http/ngx_http_special_response.c)
 - [epoll](https://en.wikipedia.org/wiki/Epoll)
+- [NGINX deepwiki](https://deepwiki.com/nginx/nginx)
