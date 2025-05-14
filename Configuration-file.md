@@ -21,7 +21,7 @@
 - Defines the port the server listens on.
 - If omitted, the standard port is used (`8000`).
 - **Example**: `"port" : 8080`
-#### `"server_name"` `:` `[` `"name"` `,` `"name"` ... `]`
+#### `"server_names"` `:` `[` `"name"` `,` `"name"` ... `]`
 - Specifies the server's hostname(s) for virtual hosting.
 - The first server block for a given `host:port` becomes the default for that address.
 - If omitted, the server will respond to any Host header that do not match other server.
