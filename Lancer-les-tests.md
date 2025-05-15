@@ -14,6 +14,11 @@ docker build -t webserv .
 docker run --rm -itv .:/app webserv
 ```
 
+#### Entrer dans un container deja existant en mode interactif
+```bash
+docker exec -it [container ID] zsh
+```
+
 #### Lancer tous les tests en supposant qu'on est dans le bon environment
 ```bash
 ./test.sh
